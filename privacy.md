@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Privacy Policy
 
-_Last updated: October 24, 2026_
+_Last updated: November 30, 2026_
 
 VibeHz sends crash and diagnostic data to Sentry. That data is not linked to your identity and is not used for tracking or advertising.
 
